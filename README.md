@@ -1,3 +1,4 @@
 # lab3
 i am arbaz khan 
-studing nims btech last year 
+completing my course next year
+
